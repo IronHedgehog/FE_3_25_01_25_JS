@@ -1,63 +1,33 @@
-const rating = "";
+// while - виконується поки умова true
 
-if (rating < 5) {
-  console.log("Кіно погане");
-} else if (rating < 7) {
-  console.log("Типу на один раз");
-} else if (rating < 7) {
-  console.log("Типу на один раз");
-} else if (rating < 7) {
-  console.log("Типу на один раз");
-} else if (rating < 7) {
-  console.log("Типу на один раз");
-} else if (rating < 7) {
-  console.log("Типу на один раз");
-} else if (rating < 9) {
-  console.log("Можна дивитись");
-} else {
-  console.log("Шедевр");
-}
+// const choice = Number(prompt("До якого числа бажаєте порахувати"));
 
-const water = "";
+// let counter = 0;
 
-// key - зміна - це те що ми обрали(те що ми будемо порівнювати)
-// case - випадок - як switch має реагувати на ті чі інші випадки
-switch (water) {
-  case "cola":
-    console.log("Видати колу");
-    break;
-  case "fanta":
-    console.log("Видати fanta");
-    break;
-  case "sprite":
-    console.log("Видати sprite");
-    break;
-  case "water":
-    console.log("Видати sprite");
-    break;
-  case "modna water":
-    console.log("Видати sprite");
-    break;
-  // else
-  default:
-    console.log("Ви зробили шось не зрозуміле, просто тицьніть під напоєм");
-    break;
-}
+// while (counter <= choice) {
+//   console.log(counter);
+// counter = counter + 1;
+// counter += 1;
+//   counter++;
+// }
 
-// Глобальне бачення
+// for
+// let i = 5 - лічильник
+// i <= 50 - умова виконання
+//i++ - крок - на скільки має збільшитись ваш лічильник після кожного виконання циклу
 
-const age = 18;
-//Блокова область бачення {}
-// {} = коробка
-if (age >= 18) {
-  let level = "Новачок";
-  console.log(level);
-  console.log("Все ок тобі " + age + " років");
-}
+// for (let i = 5; i <= 50; i += 5) {
+//   console.log(i);
+// }
 
-if (age > 30) {
-  level = "Мисливець";
-  console.log("Все ок тобі " + age + " років");
-}
-console.log(age);
-console.log(level);
+let code;
+
+do {
+  code = prompt("Введи PIN");
+
+  if (code != "1111") {
+    alert("НЕПРАВИЛЬНО");
+  }
+} while (code != "1111");
+
+alert("Ви розблокували телефон, радійте");
