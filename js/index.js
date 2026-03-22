@@ -1,33 +1,28 @@
-// while - виконується поки умова true
+// const user = "Artem";
+const user1 = "Nazar";
+// const user2 = "Artem";
 
-// const choice = Number(prompt("До якого числа бажаєте порахувати"));
+const users = ["Artem", "Nazar", "Artem"];
 
-// let counter = 0;
+console.log(user1[0]);
+console.log(users.length);
+console.log(users[1]);
+users[users.length] = "Petro";
 
-// while (counter <= choice) {
-//   console.log(counter);
-// counter = counter + 1;
-// counter += 1;
-//   counter++;
-// }
+// max
+// min
+// середне
 
-// for
-// let i = 5 - лічильник
-// i <= 50 - умова виконання
-//i++ - крок - на скільки має збільшитись ваш лічильник після кожного виконання циклу
+const sales = [300, 1000, 3000, 2000, 500];
+// console.log(Math.max(...sales));
+// sales[0] =300
+let max = sales[0];
 
-// for (let i = 5; i <= 50; i += 5) {
-//   console.log(i);
-// }
-
-let code;
-
-do {
-  code = prompt("Введи PIN");
-
-  if (code != "1111") {
-    alert("НЕПРАВИЛЬНО");
+for (let i = 1; i < sales.length; i++) {
+  const element = sales[i];
+  if (element > max) {
+    max = element;
   }
-} while (code != "1111");
+}
 
-alert("Ви розблокували телефон, радійте");
+console.log(max);
