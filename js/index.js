@@ -1,51 +1,102 @@
-// split , join
+// const book1 = { ...book, title: "Stalker" };
 
-const message = "reclam reclam фівфі фівйц йцвфіфі фів фіфі фі вфі";
+// console.log(book1);
 
-const costPerWord = 10;
+// console.log(book.title);
+// [] - застосовуються там де є розрахунки або динамічний розрахунок значення, підстановка ключів або коли ви не можете поставити крапку з певних причин
+// book[10 - 5] = 5;
 
-const messageLength = message.split(" ").length;
+// book.author = "Good Author";
 
-// console.log("спліт по пробілу");
-// console.log("спліт з пустим рядком", message.split(""));
+// console.log(book);
 
-const finalCost = costPerWord * messageLength;
+// const chest = {
+//   goldСoins: 100,
+//   itemSword: {
+//     name: "Срібний меч",
+//     quality: "Норм",
+//   },
 
-// console.log("ціна", finalCost);
+//   criticalLuck() {
+//     // this = chest
 
-// console.log(message + " вартує" + " " + finalCost);
-// console.log(`${message} вартує ${finalCost}`);
+//     // this.goldСoins
+//     console.log(this.goldСoins === chest.goldСoins);
+//     delete this.goldСoins;
+//     console.log(chest.goldСoins);
+//     console.log(this);
+//     this.itemSword.quality = "Супер мега дупер айфон макс про";
+//     this.itemSword.name = "Вбивця драконів 3000";
 
-const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+//     return `Вам критично повезло і ви отримали ${this.itemSword.name} якістю ${this.itemSword.quality}`;
+//   },
+// };
+// console.log(chest.criticalLuck());
 
-// console.log(numbers.shift());
-// console.log(numbers);
-// console.log(numbers.unshift(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
-// console.log(numbers);
-// console.log(numbers.pop());
-// console.log(numbers);
-// console.log(numbers.push(1, 2, 3, 4, 5, 6));
-// console.log(numbers);
+// function add(object, key, value) {
+//   object[key] = value;
+//   return object;
+// }
+// const unluck = "Unluck";
+// add(chest, unluck, "Не повезло");
+// console.log(chest);
 
-const indexOfTen = numbers.indexOf(1);
-if (indexOfTen !== -1) {
-  const copyArr = numbers.slice(indexOfTen, 10);
-  // console.log(copyArr);
-}
-
-// console.log(numbers);
-// let elementNumber = -1;
-
-// for (let i = 0; i < numbers.length; i++) {
-//   if (numbers[i] === 10) {
-//     elementNumber = i;
-//   }
+// for (const key in book) {
+//   console.log(book.key);
+//   delete book[key];
 // }
 
-// console.log(elementNumber);
+// console.log(book);
 
-// console.log(copyArr);
+// const keys = Object.keys(book);
 
-console.log(numbers.splice(indexOfTen, 10, 50, 40, 30, 20, 10, 0));
+// const values = Object.values(book);
 
-console.log(numbers);
+// const entries = Object.entries(book);
+
+// console.log(values);
+// console.log(entries);
+
+// for (const [key, keyValue] of entries) {
+//   console.log(key, keyValue);
+// }
+
+// const { title } = book;
+
+// console.log(book.title);
+// console.log(title);
+
+const book = {
+  title: "English is not easy",
+  countOfPages: 400,
+  author: "Author",
+};
+
+const book1 = {
+  // spread - розпилення
+  ...book,
+  isOk: true,
+};
+
+// console.log(book1);
+
+const { isOk = false, title, ...rest } = book;
+
+// console.log(isOk);
+
+console.log(rest);
+
+// console.log(book);
+
+const names = ["Artem", "Petro", "Abetka"];
+
+const [name1, name2, name3] = names;
+
+console.log(name1, name2, name3);
+const bookEntries = Object.entries(book);
+
+console.log(bookEntries);
+
+for (const [key, value] of bookEntries) {
+  console.log(key, value);
+}
