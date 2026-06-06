@@ -1,36 +1,19 @@
-// blueprint - шаблон
-// завод з виробництва
+const elements = {
+  heading1: document.querySelector(".text"),
+  ul: document.querySelector(".list"),
+  input: document.querySelector("input"),
+};
 
-class StandartPitate {
-  constructor(name, weapon, inventory = []) {
-    this.name = name;
-    this.weapon = weapon;
-    this.inventory = inventory;
-  }
+const heading = document.querySelector(".text");
 
-  stealItem(item) {
-    this.inventory.push(item);
-  }
-}
+console.log(elements.heading1);
+console.log(heading);
 
-console.log(new StandartPitate("newPirate", "sword"));
+elements.heading1.style.color = "red";
 
-console.log(new StandartPitate("newPirate2", "dagger"));
+const firstLi = elements.ul.firstElementChild;
+const secondLi = firstLi.nextElementSibling;
+console.log(secondLi);
 
-class CaptainPirate extends StandartPitate {
-  constructor(name, weapon, inventory = ["map"], animal) {
-    super(name, weapon, inventory);
-    this.animal = animal;
-  }
-
-  readMap() {
-    console.log(this.inventory[0]);
-  }
-}
-
-const Djel = new CaptainPirate("Djel", "gun", ["map"], "parrot");
-
-Djel.stealItem("money");
-
-Djel.readMap();
-console.log(Djel);
+// console.log(elements.input.getAttribute("data-max"));
+console.log(elements.input.dataset.max);
